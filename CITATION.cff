@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use CSI-GEP, please cite the article below."
+title: "CSI-GEP: Consensus and Scalable Interpretations of Gene Expression Programs in Single Cells"
+repository-code: "https://github.com/geeleherlab/CSI-GEP"
+license: MIT
+authors:
+  - name: "Geeleher Lab"
+preferred-citation:
+  type: article
+  title: "CSI-GEP: A GPU-based unsupervised machine learning approach for recovering gene expression programs in atlas-scale single-cell RNA-seq data"
+  authors:
+    - family-names: Liu
+      given-names: Xueying
+    - family-names: Chapple
+      given-names: Richard H.
+    - family-names: Bennett
+      given-names: Declan
+    - family-names: Wright
+      given-names: William C.
+    - family-names: Sanjali
+      given-names: Ankita
+    - family-names: Culp
+      given-names: Erielle
+    - family-names: Zhang
+      given-names: Yinwen
+    - family-names: Pan
+      given-names: Min
+    - family-names: Geeleher
+      given-names: Paul
+      orcid: "https://orcid.org/0000-0003-0654-2591"
+  journal: "Cell Genomics"
+  volume: 5
+  issue: 1
+  start: 100739
+  year: 2025
+  month: 1
+  doi: "10.1016/j.xgen.2024.100739"

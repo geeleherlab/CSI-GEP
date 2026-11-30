@@ -6,6 +6,26 @@ We provide a bash file for submitting jobs on HPC and all scripts package depend
 New users: follow the **[end-to-end tutorial](TUTORIAL.md)**, from raw counts to final GEPs, with a simulated example
 that runs in under an hour on a cluster.
 
+## Citing CSI-GEP
+If you use CSI-GEP, please cite:
+
+Liu X, Chapple RH, Bennett D, Wright WC, Sanjali A, Culp E, Zhang Y, Pan M, Geeleher P. CSI-GEP: A GPU-based
+unsupervised machine learning approach for recovering gene expression programs in atlas-scale single-cell RNA-seq data.
+*Cell Genomics* 5(1):100739 (2025). https://doi.org/10.1016/j.xgen.2024.100739
+
+```bibtex
+@article{Liu2025CSIGEP,
+  title   = {{CSI-GEP}: A {GPU}-based unsupervised machine learning approach for recovering gene expression programs in atlas-scale single-cell {RNA-seq} data},
+  author  = {Liu, Xueying and Chapple, Richard H. and Bennett, Declan and Wright, William C. and Sanjali, Ankita and Culp, Erielle and Zhang, Yinwen and Pan, Min and Geeleher, Paul},
+  journal = {Cell Genomics},
+  volume  = {5},
+  number  = {1},
+  pages   = {100739},
+  year    = {2025},
+  doi     = {10.1016/j.xgen.2024.100739}
+}
+```
+
 ## Python-only option (no R)
 The Jaccard and GEP-analysis steps, normally `CSI-GEP/Jaccard.R` and `CSI-GEP/GEP_analysis.R`, are also available in
 Python (`csigep` package), so the whole pipeline runs with one Python environment or the `csi-gep_py` image alone
